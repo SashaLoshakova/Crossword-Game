@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кроссворд</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+    <main class="board-wrap">
+      <div class="board" id="board">
+        <img
+          class="board-img"
+          src="assets/crossword.svg"
+          alt="Сетка кроссворда"
+          width="1241"
+          height="1383"
+          draggable="false"
+        >
+        <div class="letters" id="letters" aria-hidden="true"></div>
+        <div class="hotspots" id="hotspots"></div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" data-close aria-label="Закрыть">&times;</button>
+      <p class="modal-label" id="modal-title">Вопрос <span id="modal-num"></span></p>
+      <div class="modal-question" id="modal-question"></div>
+      <form class="modal-form" id="answer-form">
+        <input
+          type="text"
+          id="answer-input"
+          class="answer-input"
+          placeholder="Введите ответ"
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button type="submit" class="btn-submit">Проверить</button>
+      </form>
+     </div>
+  </div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
